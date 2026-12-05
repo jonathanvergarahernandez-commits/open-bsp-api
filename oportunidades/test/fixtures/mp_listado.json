@@ -1,0 +1,157 @@
+{
+  "Cantidad": 25,
+  "FechaCreacion": "2026-12-05T22:17:40.9497125Z",
+  "Version": "v1",
+  "Listado": [
+    {
+      "CodigoExterno": "1000-27-LP26",
+      "Nombre": "SERV. DE ASEO INSTALACIONES VIALIDAD PROV. BIOBÍO.",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-07T15:00:00"
+    },
+    {
+      "CodigoExterno": "1001-23-LP26",
+      "Nombre": "SUMINISTRO SIST.DE PROTECCION Y RESCATE EN ALTURA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-07T15:00:00"
+    },
+    {
+      "CodigoExterno": "1001-25-LE26",
+      "Nombre": "SERVICIO DE MAESTRANZA Y SERVICIOS MENORES",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:00:00"
+    },
+    {
+      "CodigoExterno": "1001-26-LE26",
+      "Nombre": "SERVICIO MANTENCION Y REPARAC. CAMION BEIBEN 2540",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-07T15:00:00"
+    },
+    {
+      "CodigoExterno": "1001-29-LE26",
+      "Nombre": "NEUMATICOS CAMIONES Y MAQUINARIA PESADA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-07T15:00:00"
+    },
+    {
+      "CodigoExterno": "1001-30-LE26",
+      "Nombre": "ESTABILIZADOR SUELO QUIMICO LIQUIDO-BASADO EN AGUA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-07T15:00:00"
+    },
+    {
+      "CodigoExterno": "1001-31-LP26",
+      "Nombre": "SERV.ARRIENDO Y MANTENCION BAÑOS QUIMICOS Y OTROS",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:00:00"
+    },
+    {
+      "CodigoExterno": "1002-101-LP26",
+      "Nombre": "Suministro de Mezcla Asfáltica en Caliente para colocación de capa de protección Camino Cruce Ruta 5 Huicha La Cumbre  Provincia de Chiloe.",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-10T16:00:00"
+    },
+    {
+      "CodigoExterno": "1002-102-LP26",
+      "Nombre": "CONVENIO DE MANTENCION Y REPARACION MAQUINARIA MARCA CATERPILLAR ",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-10T15:00:00"
+    },
+    {
+      "CodigoExterno": "1002-103-LP26",
+      "Nombre": "CONVENIO DE MANTENCION Y REPARACION PARA GRUAS MARCA PALFINGER",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-10T16:00:00"
+    },
+    {
+      "CodigoExterno": "1002-104-LE26",
+      "Nombre": "CONVENIO DE MANTENCION Y REPARACION CAMIONES MARCA MITSUBISHI FUSO",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-07T15:00:00"
+    },
+    {
+      "CodigoExterno": "1002-105-LE26",
+      "Nombre": "CONVENIO DE MANTENCION Y REPARACION CAMIONES MARCA FOTON",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-07T15:00:00"
+    },
+    {
+      "CodigoExterno": "1002584-15-LR26",
+      "Nombre": "EQUIPAMIENTO PARA ESCUELA FRIDOLINA BARRIENTOS",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-17T17:00:00"
+    },
+    {
+      "CodigoExterno": "1002588-110-L126",
+      "Nombre": "Adquisición de delantales antifluidos, para funcionarias de Jardines Infantiles del SLEP Puerto Cordillera",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-11T15:00:00"
+    },
+    {
+      "CodigoExterno": "1002772-131-LE26",
+      "Nombre": "INSUMOSCOMPATIBLES CON EQUIPO ROTEM SIGMA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-07T17:00:00"
+    },
+    {
+      "CodigoExterno": "1002772-132-LE26",
+      "Nombre": "FILTROS CAL SODADA CANISTER COMPATIBLE GE CS2",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T17:00:00"
+    },
+    {
+      "CodigoExterno": "1002772-135-LP26",
+      "Nombre": "INSUMOS PARA EXTRACCION DE MUESTRAS SANGUINEAS",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T17:00:00"
+    },
+    {
+      "CodigoExterno": "1002772-136-LE26",
+      "Nombre": "TEST SCREENING DE DROGAS Y ALCOHOL",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T15:25:00"
+    },
+    {
+      "CodigoExterno": "1002772-137-LP26",
+      "Nombre": "SUMINISTRO DE CATETER CON RESERVORIO Y AGUJAS",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T16:00:00"
+    },
+    {
+      "CodigoExterno": "1002772-138-LP26",
+      "Nombre": "ASPIRADOR IRRIGADOR TIPO TROMPETA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-10T17:00:00"
+    },
+    {
+      "CodigoExterno": "1002772-139-LP26",
+      "Nombre": "CAPTORES DE PIC CON KIT INSTALACION EN COMODATO",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-16T16:00:00"
+    },
+    {
+      "CodigoExterno": "1002772-140-LP26",
+      "Nombre": "DISPOSITIVOS MEDICOS PARA PROCEDIMIENTOS UROLOGICO",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-16T17:00:00"
+    },
+    {
+      "CodigoExterno": "1002772-141-LP26",
+      "Nombre": "INSUMOS CLÍNICOS Y QUIRÚRGICOS TRANSVERSALES",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-16T14:55:00"
+    },
+    {
+      "CodigoExterno": "1002772-142-LP26",
+      "Nombre": "LENTES ÓPTICOS CON ARMAZÓN PACIENTE 65 AÑOS O MAS",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-21T16:30:00"
+    },
+    {
+      "CodigoExterno": "1002772-143-LP26",
+      "Nombre": "INSUMOS COMPATIBLES CON EQUIPO AEROGEN",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-21T16:00:00"
+    }
+  ]
+}

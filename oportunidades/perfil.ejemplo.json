@@ -1,0 +1,37 @@
+{
+  "nombre": "Mi empresa",
+  "remates": {
+    "region": "Metropolitana",
+    "subtipo": "inmueble",
+    "montoMax": 3000,
+    "moneda": "UF",
+    "excluir": ["derechos sobre"]
+  },
+  "licitaciones": {
+    "palabras": [
+      "software",
+      "desarrollo web",
+      "plataforma",
+      "aplicacion movil",
+      "app movil",
+      "informatic",
+      "soporte tecnico",
+      "whatsapp",
+      "chatbot",
+      "inteligencia artificial"
+    ],
+    "excluir": ["licencia", "arriendo"],
+    "montoMin": 5000000
+  },
+  "fondos": {
+    "palabras": [
+      "emprend",
+      "capital",
+      "crece",
+      "innova",
+      "digital",
+      "tecnolog",
+      "pyme"
+    ]
+  }
+}
