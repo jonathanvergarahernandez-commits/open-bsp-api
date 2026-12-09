@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <title>Convocatorias - Widgets Sercotec</title>
+    <meta name="description" content="Widgets para Sercotec" />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+
+    <!-- Glide -->
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.core.min.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet" />
+
+    <!-- Material Symbols -->
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
+    <!-- Kit UI Sercotec -->
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/cristinafrivera1984/kit-ui-serc@v2.19/dist/css/estilos.min.css" />
+
+    <!-- CSS propio migrado -->
+    <link rel="stylesheet"
+      href="/css/site.css?v=3lxaGi1vIK2CxxCKIaGj_rUQM13JDy2y_sBzNCd114A" />
+
+    <link rel="stylesheet"
+      href="/css/convocatoria/convocatoria.css?v=v-G9p7NxBFq9id79CLzOJ9rEl22YnBl0G-x4rulkmxk" />
+    <link rel="stylesheet"
+      href="/css/new-tab-notice.css?v=ec3TuDvwV03HCGuzFY-NFWdAO8UVaIT1y5XuB0dDO6Y" />
+
+    <!-- Google Tag Manager -->
+    <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({
+        "gtm.start": new Date().getTime(),
+        event: "gtm.js",
+      });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s),
+        dl = l != "dataLayer" ? "&l=" + l : "";
+
+      j.async = true;
+      j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, "script", "dataLayer", "GTM-PLBVQ2RT");
+    </script>
+  </head>
+
+  <body class="d-flex flex-column min-vh-100">
+    <!-- Google Tag Manager noscript -->
+    <noscript b-r9brfd9ocu>
+      <iframe b-r9brfd9ocu
+        src="https://www.googletagmanager.com/ns.html?id=GTM-PLBVQ2RT"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"></iframe>
+    </noscript>
+
+    <main b-r9brfd9ocu class="flex-grow-1">
+      <div class="container-wordpress">
+        <h1 class="visually-hidden">Postulaciones abiertas</h1>
+        <form method="get" action="/Convocatorias">
+          <input type="hidden" id="timeZone" name="timeZone" />
+
+          <div class="row fixed-box-form" style="background-color:#fff;">
+            <div class="col-12 col-sm-6 col-md-6 col-lg-auto my-2">
+              <label for="select-region"
+                class="form-label kit-gob">Selecciona tu región:</label>
+            </div>
+
+            <div class="col my-2">
+              <select class="form-select kit-gob" id="select-region"
+                name="idregion">
+                <option value="0">Todas</option>
+
+                <option value="15">
+                                Regi&#xF3;n de Arica y Parinacota
+                            </option>
+                <option value="1">
+                                Regi&#xF3;n de Tarapac&#xE1;
+                            </option>
+                <option value="2">
+                                Regi&#xF3;n de Antofagasta
+                            </option>
+                <option value="3">
+                                Regi&#xF3;n de Atacama
+                            </option>
+                <option value="4">
+                                Regi&#xF3;n de Coquimbo
+                            </option>
+                <option value="5">
+                                Regi&#xF3;n de Valpara&#xED;so
+                            </option>
+                <option value="13">
+                                Regi&#xF3;n Metropolitana
+                            </option>
+                <option value="6">
+                                Regi&#xF3;n de O&#x27;Higgins
+                            </option>
+                <option value="7">
+                                Regi&#xF3;n del Maule
+                            </option>
+                <option value="8">
+                                Regi&#xF3;n del Biob&#xED;o
+                            </option>
+                <option value="16">
+                                Regi&#xF3;n de &#xD1;uble
+                            </option>
+                <option value="9">
+                                Regi&#xF3;n de La Araucan&#xED;a
+                            </option>
+                <option value="14">
+                                Regi&#xF3;n de Los R&#xED;os
+                            </option>
+                <option value="10">
+                                Regi&#xF3;n de Los Lagos
+                            </option>
+                <option value="11">
+                                Regi&#xF3;n de Ays&#xE9;n
+                            </option>
+                <option value="12">
+                                Regi&#xF3;n de Magallanes
+                            </option>
+                <option value="17">
+                                Nacional
+                            </option>
+              </select>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-6 col-lg-auto my-2">
+              <label for="select-etapa"
+                class="form-label kit-gob">¿En qué etapa de tu emprendimiento estás?:</label>
+            </div>
+            <div class="col my-2">
+              <select class="form-select kit-gob" id="select-etapa"
+                name="idetapa">
+                <option value="0">Todas</option>
+
+                <option value="678fb8834243ab5dc31feeff">
+                                    Quiero emprender
+                                </option>
+                <option value="678fb8aa4243ab5dc31fef01">
+                                    Tengo una mipyme
+                                </option>
+                <option value="678fb8cd4243ab5dc31fef03">
+                                    Tengo una organizaci&#xF3;n
+                                </option>
+              </select>
+            </div>
+
+            <div class="col-12 col-md-auto my-1 d-flex align-items-end">
+              <button type="submit"
+                class="btn-primary rounded-pill w-100"
+                aria-label="Buscar postulaciones abiertas de tu región">
+                        <span class="material-symbols-outlined align-middle" aria-hidden="true">search </span>
+                        Buscar
+                    </button>
+            </div>
+          </div>
+        </form>
+        <div class="margin-fixed" id="listaConvocatorias">
+          <div class="box-item-postulaciones row">
+            <div class="col-md-9">
+              <a class="me-2 d-inline"
+                href="https://www.sercotec.cl/convocatoria/crece-sostenible-restaurantes-de-nuble_fndr-2026/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="CRECE SOSTENIBLE &#x201C;RESTAURANTES DE &#xD1;UBLE&#x201D;, FNDR 2026. Abre en una nueva pesta&#xF1;a">
+                CRECE SOSTENIBLE &#x201C;RESTAURANTES DE &#xD1;UBLE&#x201D;, FNDR 2026
+            </a>
+
+              <span class="chips-main primary-info-light-blue">
+                <span>&#9679; Cierra en 9 días</span>
+              </span>
+
+              <div class="d-flex flex-sm-row flex-column mb-2 mt-3">
+                <div class="me-2 my-1 startPost align-items-center">
+                  <span class="material-symbols-outlined align-bottom"
+                    aria-hidden="true">calendar_month</span>
+                  <p class="d-inline">
+                    <strong>Inicio:</strong>
+                    17-11-2026 a las 12:00 hrs
+                </p>
+                </div>
+
+                <div class="me-2 my-1 endPost align-items-center">
+                  <span class="material-symbols-outlined align-bottom"
+                    aria-hidden="true">calendar_month</span>
+                  <p class="d-inline">
+                    <strong>Cierre:</strong>
+                    14-12-2026 a las 15:00 hrs
+                </p>
+                </div>
+
+                <div class="me-2 my-1">
+                  <span class="material-symbols-outlined align-bottom"
+                    aria-hidden="true">location_on</span>
+                  <p class="d-inline">Regi&#xF3;n de &#xD1;uble</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-auto box-button">
+              <a class="btn-primary-dk-blue rounded-pill"
+                href="https://www.sercotec.cl/convocatoria/crece-sostenible-restaurantes-de-nuble_fndr-2026/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="M&#xE1;s informaci&#xF3;n sobre esta convocatoria CRECE SOSTENIBLE &#x201C;RESTAURANTES DE &#xD1;UBLE&#x201D;, FNDR 2026. Abre en una nueva pesta&#xF1;a">
+                Más información
+            </a>
+            </div>
+          </div>
+        </div>
+        <div class="d-flex justify-content-center"
+          id="contenedorCargarMas"></div>
+        <div id="estadoConvocatorias"
+          class="visually-hidden"
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+          tabindex="-1"></div>
+      </div>
+    </main>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Glide JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/glide.min.js"></script>
+
+    <!-- JS propio -->
+    <script
+      src="/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo"></script>
+
+    <script
+      src="/js/convocatorias/convocatorias.js?v=BljXgHh5iiVlfxwQAPmQu6JOGKeOJxG0QR4wolp40Yc"></script>
+    <script
+      src="/js/new-tab-notice.js?v=Rbsq4eOWT0m0EUvEa0sDYtSS-wlB90z6I42hDhmnlZo"></script>
+  </body>
+</html>
